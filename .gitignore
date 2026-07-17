@@ -1,0 +1,33 @@
+# 의존성
+node_modules/
+package-lock.json
+yarn.lock
+
+# 빌드 결과
+dist/
+build/
+*.min.js
+*.min.css
+
+# IDE 및 편집기
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# 로그 파일
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS 파일
+Thumbs.db
+.DS_Store

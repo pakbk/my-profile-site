@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAK BYEONGGIL - ERP Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6 0%, #a855f7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .grid-pattern {
+            background-image:
+                linear-gradient(0deg, transparent 24%, rgba(59, 130, 246, .05) 25%, rgba(59, 130, 246, .05) 26%, transparent 27%, transparent 74%, rgba(59, 130, 246, .05) 75%, rgba(59, 130, 246, .05) 76%, transparent 77%, transparent),
+                linear-gradient(90deg, transparent 24%, rgba(59, 130, 246, .05) 25%, rgba(59, 130, 246, .05) 26%, transparent 27%, transparent 74%, rgba(59, 130, 246, .05) 75%, rgba(59, 130, 246, .05) 76%, transparent 77%, transparent);
+            background-size: 50px 50px;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(59, 130, 246, 0.2);
+        }
+
+        .skill-bar {
+            background: linear-gradient(90deg, #3b82f6 0%, #a855f7 100%);
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white">
+    <!-- Navigation Header -->
+    <header id="navbar" class="sticky top-0 z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-700/50 transition-all duration-300">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold gradient-text">PAK</div>
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#home" class="nav-link text-slate-300 hover:text-emerald-400 transition-colors" data-section="home">홈</a></li>
+                <li><a href="#about" class="nav-link text-slate-300 hover:text-emerald-400 transition-colors" data-section="about">소개</a></li>
+                <li><a href="#skills" class="nav-link text-slate-300 hover:text-emerald-400 transition-colors" data-section="skills">기술스택</a></li>
+                <li><a href="#projects" class="nav-link text-slate-300 hover:text-emerald-400 transition-colors" data-section="projects">프로젝트</a></li>
+                <li><a href="#contact" class="nav-link text-slate-300 hover:text-emerald-400 transition-colors" data-section="contact">연락처</a></li>
+            </ul>
+            <button class="md:hidden text-emerald-400">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-[50vh] flex items-center justify-center grid-pattern relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-blue-600/10 to-purple-600/10"></div>
+        <div class="relative z-10 text-center px-4 fade-in">
+            <h1 class="text-6xl sm:text-7xl font-bold mb-6 gradient-text">PAK BYEONGGIL</h1>
+            <p class="text-3xl sm:text-4xl text-slate-300 mb-4">ERP 개발자 / 책임</p>
+            <p class="text-lg sm:text-xl text-slate-400 mb-8 max-w-2xl mx-auto">15년차 ERP 시스템 개발 전문가</p>
+            <div class="flex gap-4 justify-center flex-wrap">
+                <a href="#projects" class="px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg font-semibold hover:shadow-lg hover:shadow-blue-500/50 transition-all">
+                    프로젝트 보기
+                </a>
+                <a href="#contact" class="px-8 py-3 border-2 border-emerald-400 text-emerald-400 rounded-lg font-semibold hover:bg-emerald-400/10 transition-all">
+                    연락하기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">소개</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center fade-in">
+                <div>
+                    <h3 class="text-2xl font-semibold mb-6 text-emerald-400">경력</h3>
+                    <p class="text-slate-300 text-lg leading-relaxed mb-6">
+                        15년 이상의 ERP 시스템 개발 경험을 보유하고 있습니다. C#과 WPF를 활용한 Windows 기반 애플리케이션 개발부터 MSSQL을 통한 복잡한 데이터 구조 설계까지 ERP 구축의 전 과정을 담당해왔습니다.
+                    </p>
+                    <p class="text-slate-300 text-lg leading-relaxed">
+                        제조, 물류, 재무 등 다양한 산업의 대규모 시스템 구축 프로젝트를 주도했으며, 팀 리드로서 개발팀 관리 및 기술적 의사결정을 맡고 있습니다.
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="bg-slate-700/50 rounded-lg p-6 text-center border border-blue-500/30 hover:border-emerald-400/50 transition-colors">
+                        <div class="text-4xl font-bold gradient-text mb-2">15+</div>
+                        <p class="text-slate-400">년 경력</p>
+                    </div>
+                    <div class="bg-slate-700/50 rounded-lg p-6 text-center border border-purple-500/30 hover:border-emerald-400/50 transition-colors">
+                        <div class="text-4xl font-bold gradient-text mb-2">50+</div>
+                        <p class="text-slate-400">프로젝트</p>
+                    </div>
+                    <div class="bg-slate-700/50 rounded-lg p-6 text-center border border-blue-500/30 hover:border-emerald-400/50 transition-colors">
+                        <div class="text-4xl font-bold gradient-text mb-2">10+</div>
+                        <p class="text-slate-400">팀 리드</p>
+                    </div>
+                    <div class="bg-slate-700/50 rounded-lg p-6 text-center border border-purple-500/30 hover:border-emerald-400/50 transition-colors">
+                        <div class="text-4xl font-bold gradient-text mb-2">100M+</div>
+                        <p class="text-slate-400">LOC</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">기술스택</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- C# Card -->
+                <div class="bg-slate-800 rounded-lg p-8 card-hover border border-blue-500/30 fade-in">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-600 to-blue-400 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-2xl font-bold">C#</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-blue-400">C#</h3>
+                    <p class="text-slate-400 mb-6">
+                        Windows 기반 ERP 애플리케이션의 핵심 언어로 15년 이상 사용해온 주력 기술입니다. 객체지향 프로그래밍, 비동기 처리, LINQ 등 고급 기능을 능숙하게 다룹니다.
+                    </p>
+                    <div class="mb-2 text-sm font-semibold text-slate-300">숙련도</div>
+                    <div class="w-full bg-slate-700 rounded-full h-3 overflow-hidden">
+                        <div class="skill-bar h-full" style="width: 95%"></div>
+                    </div>
+                </div>
+
+                <!-- WPF Card -->
+                <div class="bg-slate-800 rounded-lg p-8 card-hover border border-purple-500/30 fade-in" style="animation-delay: 0.1s">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-600 to-purple-400 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-2xl font-bold">UI</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-purple-400">WPF</h3>
+                    <p class="text-slate-400 mb-6">
+                        Windows Presentation Foundation을 통한 풍부한 UI/UX 개발에 특화되어 있습니다. MVVM 패턴 구현, 커스텀 컨트롤 개발, 데이터 바인딩 등 실무 경험이 풍부합니다.
+                    </p>
+                    <div class="mb-2 text-sm font-semibold text-slate-300">숙련도</div>
+                    <div class="w-full bg-slate-700 rounded-full h-3 overflow-hidden">
+                        <div class="skill-bar h-full" style="width: 92%"></div>
+                    </div>
+                </div>
+
+                <!-- MSSQL Card -->
+                <div class="bg-slate-800 rounded-lg p-8 card-hover border border-emerald-500/30 fade-in" style="animation-delay: 0.2s">
+                    <div class="w-16 h-16 bg-gradient-to-br from-emerald-600 to-emerald-400 rounded-lg flex items-center justify-center mb-6">
+                        <span class="text-2xl font-bold">DB</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4 text-emerald-400">MSSQL</h3>
+                    <p class="text-slate-400 mb-6">
+                        Microsoft SQL Server를 활용한 엔터프라이즈급 데이터베이스 설계 및 최적화가 전문입니다. 복잡한 쿼리, 스토어드 프로시저, 인덱싱 전략 등을 능숙하게 다룹니다.
+                    </p>
+                    <div class="mb-2 text-sm font-semibold text-slate-300">숙련도</div>
+                    <div class="w-full bg-slate-700 rounded-full h-3 overflow-hidden">
+                        <div class="skill-bar h-full" style="width: 94%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-slate-800/50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">프로젝트</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-slate-800 rounded-lg overflow-hidden card-hover border border-slate-700/50 fade-in">
+                    <div class="h-48 bg-gradient-to-br from-blue-600 to-purple-600 flex items-center justify-center">
+                        <span class="text-5xl">🏭</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3 text-blue-400">제조업 ERP 시스템</h3>
+                        <p class="text-slate-400 mb-6 text-sm">
+                            생산, 재고, 회계를 통합한 대규모 제조업 ERP 시스템. 실시간 생산 현황 추적 및 자동화된 발주 시스템 구축.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">C#</span>
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">WPF</span>
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">MSSQL</span>
+                        </div>
+                        <div class="text-xs text-slate-500">2018 - 2020</div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-slate-800 rounded-lg overflow-hidden card-hover border border-slate-700/50 fade-in" style="animation-delay: 0.1s">
+                    <div class="h-48 bg-gradient-to-br from-purple-600 to-emerald-600 flex items-center justify-center">
+                        <span class="text-5xl">📦</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3 text-purple-400">물류센터 WMS 구축</h3>
+                        <p class="text-slate-400 mb-6 text-sm">
+                            입출고 실시간 추적 시스템으로 작업 효율성 400% 향상. 바코드 기반 자동화 시스템 및 모바일 앱 연동.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">C#</span>
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">WPF</span>
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">MSSQL</span>
+                        </div>
+                        <div class="text-xs text-slate-500">2020 - 2022</div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-slate-800 rounded-lg overflow-hidden card-hover border border-slate-700/50 fade-in" style="animation-delay: 0.2s">
+                    <div class="h-48 bg-gradient-to-br from-emerald-600 to-blue-600 flex items-center justify-center">
+                        <span class="text-5xl">💼</span>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-semibold mb-3 text-emerald-400">인사급여 관리시스템</h3>
+                        <p class="text-slate-400 mb-6 text-sm">
+                            급여 계산, 인사기록 관리, 퇴직금 계산 등 통합 인사 관리 솔루션. 세무 기준 완벽 준수.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">C#</span>
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">MSSQL</span>
+                            <span class="px-3 py-1 bg-emerald-400/20 text-emerald-400 rounded-full text-xs font-semibold">Reports</span>
+                        </div>
+                        <div class="text-xs text-slate-500">2022 - 2024</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-12 text-center gradient-text">연락처</h2>
+            <div class="max-w-2xl mx-auto fade-in">
+                <div class="bg-gradient-to-r from-blue-600/20 to-purple-600/20 rounded-lg p-12 border border-blue-500/30 text-center">
+                    <p class="text-slate-300 text-lg mb-8">
+                        새로운 프로젝트나 협력 기회가 있으신가요? 언제든지 연락 주세요.
+                    </p>
+                    <div class="flex items-center justify-center gap-4 mb-8">
+                        <span class="text-4xl">📧</span>
+                        <a href="mailto:parkbk119@gmail.com" class="text-2xl font-semibold text-emerald-400 hover:text-emerald-300 transition-colors break-all">
+                            parkbk119@gmail.com
+                        </a>
+                    </div>
+                    <button onclick="copyEmail()" class="px-6 py-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-lg font-semibold hover:shadow-lg hover:shadow-blue-500/50 transition-all">
+                        이메일 복사
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 border-t border-slate-700/50 py-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-slate-500">
+            <p>&copy; 2024 PAK BYEONGGIL. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scroll and active nav link
+        document.querySelectorAll('a[href^="#"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Active nav link highlighting
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('text-emerald-400');
+                        link.classList.add('text-slate-300');
+                    });
+                    const activeLink = document.querySelector(`a[data-section="${entry.target.id}"]`);
+                    if (activeLink) {
+                        activeLink.classList.remove('text-slate-300');
+                        activeLink.classList.add('text-emerald-400');
+                    }
+                }
+            });
+        }, { threshold: 0.3 });
+
+        sections.forEach(section => {
+            sectionObserver.observe(section);
+        });
+
+        // Header scroll effect
+        let lastScroll = 0;
+        const navbar = document.getElementById('navbar');
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            if (currentScroll > 0) {
+                navbar.classList.add('border-slate-700');
+            } else {
+                navbar.classList.remove('border-slate-700');
+            }
+
+            lastScroll = currentScroll;
+        });
+
+        // Copy email function
+        function copyEmail() {
+            const email = 'parkbk119@gmail.com';
+            navigator.clipboard.writeText(email).then(() => {
+                const btn = event.target;
+                const originalText = btn.textContent;
+                btn.textContent = '복사됨!';
+                setTimeout(() => {
+                    btn.textContent = originalText;
+                }, 2000);
+            });
+        }
+    </script>
+</body>
+</html>
